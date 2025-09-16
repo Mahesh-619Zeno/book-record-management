@@ -85,7 +85,7 @@ exports.getAllIssuedBooks = async (req, res) => {
       data: issuedBooksData,
     });
   } catch (error) {
-    console.error("Error fetching issued books:", error);
+    console.error("Error fetching issued books:", error.message);
     return res.status(500).json({
       success: false,
       message: "Internal server error",
